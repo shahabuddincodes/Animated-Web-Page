@@ -1,22 +1,77 @@
-# React + Vite
+# Animated Web Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based frontend project exploring animated user interfaces. The project uses **Motion** for animation and **Tailwind CSS v4** for utility-first styling, with Vite providing the development and build workflow.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19 and React DOM
+- Motion for declarative UI animation
+- Tailwind CSS v4
+- Vite and the React plugin
+- ESLint for code-quality checks
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-Next Goal 3d animation
+### Prerequisites
 
-## Expanding the ESLint configuration
+Install Node.js and npm:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+node --version
+npm --version
+```
 
+### Clone the repository
 
-## Development checks
+```bash
+git clone https://github.com/shahabuddincodes/Animated-Web-Page.git
+cd Animated-Web-Page
+```
 
-Run `npm run lint` to check the source files and `npm run build` to verify the production bundle before sharing changes.
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL printed by Vite in your terminal.
+
+## Available Scripts
+
+- `npm run dev` — start the local development server.
+- `npm run build` — generate the production build.
+- `npm run preview` — preview the production build.
+- `npm run lint` — check source files with ESLint.
+
+## Animation Learning Goals
+
+The project provides a place to practise frontend motion concepts such as:
+
+- Animating elements between visual states.
+- Coordinating entrance and exit transitions.
+- Building smooth interactions without manually managing animation timers.
+- Combining animation with responsive layouts.
+- Keeping motion purposeful and supportive of the user experience.
+
+These are learning topics rather than a claim that every item is already implemented.
+
+## Development Checklist
+
+Before pushing changes, run:
+
+```bash
+npm run lint
+npm run build
+```
+
+Keep components focused, prefer reusable animation patterns, and ensure that motion does not make the interface difficult to use.
+
+## Author
+
+**Shahab Uddin** — [GitHub profile](https://github.com/shahabuddincodes).
