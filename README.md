@@ -75,3 +75,17 @@ Keep components focused, prefer reusable animation patterns, and ensure that mot
 ## Author
 
 **Shahab Uddin** — [GitHub profile](https://github.com/shahabuddincodes).
+
+## Motion and Accessibility
+
+Animation should communicate hierarchy or state changes rather than distract. Prefer short, consistent transitions and avoid animating large numbers of elements at once.
+
+Consider reduced-motion preferences when implementing transitions. Important content and controls should remain usable when animation is reduced or disabled.
+
+## Suggested Next Steps
+
+- Keep animation variants reusable where patterns repeat.
+- Check layouts at mobile and desktop widths.
+- Test interactive elements with keyboard navigation.
+- Run the lint and production build commands before publishing.
+
